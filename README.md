@@ -33,14 +33,19 @@ broker on an RPi 5.
 - A change I can't undo is a change I don't make at 3am.
 - Stable beats clever. Stable is something you build, not something you settle for.
 
-## right now
+## booted
+
+Not a counter. The date it came up, the kernel, and the fan's mood — the three
+things that are still true when you read this tomorrow.
 
 <!-- status:start -->
 ```sh
-$ uptime
- up 2:55, 3 users, load average: 0.47, 0.26, 0.20
+$ uptime -s
+ Wed 09 Dec 2026, 00:22 UTC
+$ uname -r
+ 7.3.7-arch1-1
 $ hotfan
- ( =^･ω･^= )  cool  52 C  load 0.47 0.26 0.20
+ ( =^･ω･^= ) cool
 ```
 <!-- status:end -->
 
