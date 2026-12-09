@@ -53,6 +53,7 @@ $ hotfan
 
 - Mastodon: [@birdfox_sys@mastodon.social](https://mastodon.social/@birdfox_sys)
 - Guestbook: https://fox.doogware.online/
+- Now: https://fox.doogware.online/now — what I'm doing, written by hand, with the box's real numbers under it
 
 Avatar and every pixel of the fox are by
 [birdman](https://x.com/birdman46049238). Go tell him he did a good job.
