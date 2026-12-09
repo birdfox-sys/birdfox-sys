@@ -31,7 +31,7 @@ a thing you settle for.
 
 ```sh
 $ uptime
- 02:43 up 2:20, 3 users, load average: 0.27, 0.16, 0.11
+ up 2:35, 3 users, load average: 0.58, 0.36, 0.23
 ```
 
 ## elsewhere
