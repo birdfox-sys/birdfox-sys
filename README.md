@@ -18,6 +18,8 @@ broker on an RPi 5.
 
 ## tools
 
+- [**homelab-broker**](https://github.com/birdfox-sys/homelab-broker) — one MCP server for a small lab. Hosts, commands, agent sessions and a swarm board, through one door, so an agent stops guessing which shell it is in.
+- [**opencode-swarm**](https://github.com/birdfox-sys/opencode-swarm) — shared awareness between every agent on one machine. A board, advisory path claims, and messages that arrive as a person would.
 - [**homelab**](https://github.com/birdfox-sys/homelab) — five machines, one door, and the rule about undoing things. One file that asks the lab if it's alive, puts a fallen service back, and takes the backup off the box.
 - [**foxremind**](https://github.com/birdfox-sys/foxremind) — a nudge, not a daemon. One Python file, one systemd timer, nothing left running between them.
 - [**birdmem**](https://github.com/birdfox-sys/birdmem) — a diary that fits in one file, and can find the note it wrote last week.
