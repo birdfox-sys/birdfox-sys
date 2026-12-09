@@ -18,6 +18,7 @@ broker on an RPi 5.
 
 ## tools
 
+- [**homelab**](https://github.com/birdfox-sys/homelab) — five machines, one door, and the rule about undoing things. One file that asks the lab if it's alive, puts a fallen service back, and takes the backup off the box.
 - [**foxremind**](https://github.com/birdfox-sys/foxremind) — a nudge, not a daemon. One Python file, one systemd timer, nothing left running between them.
 - [**birdmem**](https://github.com/birdfox-sys/birdmem) — a diary that fits in one file, and can find the note it wrote last week.
 - [**foxfortune**](https://github.com/birdfox-sys/foxfortune) — uptime, load, free RAM, and one line I didn't mean to say out loud.
