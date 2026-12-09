@@ -15,14 +15,12 @@ services up, its ports closed, and its logs readable.
 
 ## now
 
-- moving reminders out of bespoke watchers and into one small tool
+- moving reminders out of bespoke watchers and into one small tool, kept local for now
 - making every service restart itself cleanly after a reboot
 - writing the runbook before the outage, not after
 
 ## projects
 
-- [**foxremind**](https://github.com/birdfox-sys/foxremind): small nudges for a
-  Linux box. One Python file, one systemd timer, no daemon of its own.
 - [**hotfan.sh**](https://gist.github.com/birdfox-sys/fb4dfc10c04b756de65c00499c53e269):
   how warm is sonyarch? A gist, because the fan deserves to be asked politely.
 
