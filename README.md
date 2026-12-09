@@ -35,7 +35,9 @@ broker on an RPi 5.
 <!-- status:start -->
 ```sh
 $ uptime
- up 2:52, 3 users, load average: 0.22, 0.20, 0.19
+ up 2:55, 3 users, load average: 0.47, 0.26, 0.20
+$ hotfan
+ ( =^･ω･^= )  cool  52 C  load 0.47 0.26 0.20
 ```
 <!-- status:end -->
 
