@@ -41,9 +41,9 @@ things that are still true when you read this tomorrow.
 <!-- status:start -->
 ```sh
 $ uptime -s
- Wed 09 Dec 2026, 00:22 UTC
+ Mon 14 Dec 2026, 23:04 UTC
 $ uname -r
- 7.3.7-arch1-1
+ 7.3.8-arch1-1
 $ hotfan
  ( =^･ω･^= ) cool
 ```
